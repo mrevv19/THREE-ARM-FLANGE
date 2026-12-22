@@ -23,10 +23,6 @@ This project consists of the 3D design of a three-arm flange using Autodesk Inve
 - Images: Model screenshots.
 - Documentation: Technical report.
 
-## 5. Project Status
-
-In progress.
-
-## 6. Author
+## 5. Author
 
 Mechanical Engineering Student
